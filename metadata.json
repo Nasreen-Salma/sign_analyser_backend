@@ -1,0 +1,6 @@
+{
+  "name": "SignVerify ML",
+  "description": "A machine learning application for verifying signature genuineness using scikit-learn and FastAPI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
